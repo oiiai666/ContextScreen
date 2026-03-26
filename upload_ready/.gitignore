@@ -1,0 +1,16 @@
+# Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# 打包生成的巨大文件
+build/
+dist/
+*.spec
+
+# 本地缓存和记忆（绝对不能传！）
+memory.json
+debug_temp.png
+.env
