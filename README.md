@@ -4,7 +4,7 @@
 
 ![Demo](这里填入你的GIF动图链接，极其重要！)
 
-> **🚀 快速体验：** [点击下载免安装可执行程序 (Release)](https://github.com/你的用户名/你的仓库名/releases)
+> **🚀 快速体验：** [点击下载免安装可执行程序 (Release)](https://github.com/oiiai666/ContextScreen/releases/tag/v0.1.0)
 
 ---
 
