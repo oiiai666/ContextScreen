@@ -2,7 +2,12 @@
 
 一个基于 PyQt6 构建的 Windows 系统级多模态 AI 助手。通过全局热键随时截取屏幕上下文（Context），打破网页端对话框的割裂感，实现工作流中的“所见即问”。
 
-![Demo](这里填入你的GIF动图链接，极其重要！)
+![ContextScreen预览展示1](https://github.com/user-attachments/assets/54444c32-2333-4673-b5ec-385d3d0bd484)
+
+![ContextScreen预览展示2](https://github.com/user-attachments/assets/8345155c-0a62-4f08-bbf2-42f8689b731e)
+
+![ContextScreen预览展示3](https://github.com/user-attachments/assets/e5d4daad-c947-4cf7-baca-df7579e8cd7c)
+
 
 > **🚀 快速体验：** [点击下载免安装可执行程序 (Release)](https://github.com/oiiai666/ContextScreen/releases/tag/v0.1.0)
 
